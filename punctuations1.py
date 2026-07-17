@@ -9,10 +9,3 @@ for ele in n:
 print("The string without punctuation:",res)
 
 
-# n=anci@$%^
-
-# ele=a
-# re=res+ele  =" "+a=a
-# ele=n
-# res=res+ele  =a+n=anci
-

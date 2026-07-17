@@ -1,18 +1,16 @@
-n = int(input("Enter number of elements: "))
+numbers = [3, 7, 2, 9, 1]
 
-y = []
+largest = numbers[0]
+second_largest = numbers[0]
 
-for i in range(n):
-    y.append(int(input("Enter number: ")))
+for num in numbers:
+    if num > largest:
+        second_largest = largest
+        largest = num
+    elif num > second_largest and num != largest:
+        second_largest = num
 
-# Bubble Sort
-for i in range(n):
-    for j in range(0, n - i - 1):
-        if y[j] > y[j + 1]:
-            y[j], y[j + 1] = y[j + 1], y[j]
+print("Largest:", largest)
+print("Second Largest:", second_largest)
 
 
-
-print('Sorted list:', y)
-print('Largest element is', y[-1])
-print('Second largest element is', y[-2])

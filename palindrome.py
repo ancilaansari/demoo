@@ -10,6 +10,7 @@ else:
 
 
 
+
 # stri =madam
 
 # n=5
@@ -18,8 +19,23 @@ else:
 # m a d a m
 # n-1  -1 -1   rev= rev+stri[i]
 
-# 4    
+# for i in range(n-1,-1,-1):
+     
+   
+#      4,3,2,1,0
 
+# i=4
+# rev=rev+stri[4]  = m
+# i=3
+# rev=rev+stri[3]  = ma
+# i=2
+# rev=rev+stri[2]  = mad
+# i=1
+# rev=rev+stri[1]  = mada
+# i=0   
+# rev=rev+stri[0]  = madam
+# 4    
+ 
 # rev=rev+stri[4]  = m
 # 3   rev=rev+stri[3]  = ma
 # 2   rev=rev+stri[2]  = mad
